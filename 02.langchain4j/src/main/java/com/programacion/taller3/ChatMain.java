@@ -5,13 +5,14 @@ import dev.langchain4j.model.openai.OpenAiChatModel;
 
 public class ChatMain {
 
-    static String base_url = "https://api.groq.com/openai/v1";
-    static String key = System.getenv("GROQ_API_KEY");
-    static String model = "llama-3.1-8b-instant";
+//    static String base_url = "https://api.groq.com/openai/v1";
+//    static String key = System.getenv("GROQ_API_KEY");
+//    static String model = "gemma-4-E4B-it-Q4_K_S.gguf";
 
-//    static String base_url = "http://localhost:8080";
-//    static String key = System.getenv("api-key-real");
-//    static String model = "llama-2-7b-chat.Q4_0.gguf";
+    static String base_url = "http://localhost:8080";
+    static String key = System.getenv("api-key-real");
+    //static String model = "llama-2-7b-chat.Q4_0.gguf";
+    static String model = "gemma-4-E4B-it-Q4_K_S.gguf";
 
     public static ChatModel chatModel() {
 
@@ -24,7 +25,7 @@ public class ChatMain {
                 .build();
     }
 
-    static void main() {
+    public static void main(String[] args) {
 
         ChatModel chatModel = ChatMain.chatModel();
         var respuesta = chatModel.chat("Que es Langchain4J?");
@@ -32,4 +33,3 @@ public class ChatMain {
         System.out.println(respuesta);
     }
 }
-
