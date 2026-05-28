@@ -29,3 +29,4 @@ tasks.test {
 //modelo all-minilm -- para levantar un servidor
 //llama-server --model "C:\tools\llama-models\all-minilm-l6-v2-q8_0.gguf" --embedding
 //C:\tools\llama-cpp
+//5505589245

@@ -1,0 +1,15 @@
+server:
+  port: 8090
+
+app:
+  key: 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
+  aimodel: llama-3.1-8b-instant
+  url: https://api.groq.com/openai/v1
+
+spring:
+  ai:
+    openai:
+      api-key: ${app.key}
+      base-url: ${app.url}
+      chat:
+        model: ${app.aimodel}
