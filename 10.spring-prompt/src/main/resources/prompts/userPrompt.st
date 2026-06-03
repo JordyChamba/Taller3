@@ -1,0 +1,1 @@
+Responde la siguiente pregunta basándote en el sílabo: {question}
