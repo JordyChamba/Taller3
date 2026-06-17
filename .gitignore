@@ -18,3 +18,6 @@ Thumbs.db
 # Archivo de modelo pesado (y su carpeta)
 # Ignora la carpeta 'models' dentro de '11.spring-rag'
 /11.spring-rag/src/main/resources/models/
+
+# Ignorar la carpeta de PDFs procesados
+/11.spring-rag/pdf/procesados/
