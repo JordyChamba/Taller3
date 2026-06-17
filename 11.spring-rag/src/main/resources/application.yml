@@ -12,21 +12,19 @@ spring:
       enabled: true
       file: 11.spring-rag/docker-compose.yml
   ai:
-    model:
-      embedding: openai
     embedding:
       transformer:
-        onnx:
-          model-uri: classpath:models/model.onnx
-        tokenizer:
-          uri: classpath:models/tokenizer.json
+        model-uri: classpath:models/model.onnx
+        tokenizer-uri: classpath:models/tokenizer.json
     vectorstore:
       qdrant:
         collection-name: springai
     openai:
       api-key: ${app.key}
       base-url: ${app.url}
+      chat:
+        model: ${app.aimodel}
 
-logging:
-  level:
-    org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG
+#logging:
+#  level:
+#   org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG

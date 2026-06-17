@@ -7,6 +7,7 @@ import org.springframework.ai.model.openai.autoconfigure.OpenAiEmbeddingAutoConf
 @SpringBootApplication(exclude = { OpenAiEmbeddingAutoConfiguration.class })
 public class SpringAiRagMain {
     public static void main(String[] args) {
+        System.setProperty("ai.djl.pytorch.prefers_cpu", "true");
         SpringApplication.run(SpringAiRagMain.class, args);
     }
 }
