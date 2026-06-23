@@ -1,30 +1,8 @@
-server:
-  port: 8090
-
-app:
-  key: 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
-  aimodel: llama-3.1-8b-instant
-  url: https://api.groq.com/openai/v1
-
 spring:
-  docker:
-    compose:
-      enabled: true
-      file: 11.spring-rag/docker-compose.yml
   ai:
-    embedding:
-      transformer:
-        model-uri: classpath:models/model.onnx
-        tokenizer-uri: classpath:models/tokenizer.json
-    vectorstore:
-      qdrant:
-        collection-name: springai
     openai:
-      api-key: ${app.key}
-      base-url: ${app.url}
+      api-key: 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
+      base-url: https://api.groq.com/openai/v1
       chat:
-        model: ${app.aimodel}
-
-#logging:
-#  level:
-#   org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG
+        options:
+          model: llama-3.1-8b-instant

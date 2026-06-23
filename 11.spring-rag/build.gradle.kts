@@ -34,6 +34,7 @@ dependencies {
 
     //--Vector Store
     implementation("org.springframework.ai:spring-ai-starter-vector-store-qdrant")
+    //implementation("org.springframework.ai:spring-ai-vector-store-Advisor")
 
     // EIPs
     implementation("org.apache.camel.springboot:camel-spring-boot-starter:4.20.0")
@@ -44,4 +45,8 @@ dependencyManagement {
     imports {
         mavenBom("org.springframework.ai:spring-ai-bom:${property("springAiVersion")}")
     }
+}
+
+configurations.all {
+    exclude(group = "ai.djl.pytorch")
 }
