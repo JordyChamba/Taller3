@@ -34,11 +34,17 @@ dependencies {
 
     //--Vector Store
     implementation("org.springframework.ai:spring-ai-starter-vector-store-qdrant")
-    //implementation("org.springframework.ai:spring-ai-vector-store-Advisor")
+    implementation("org.springframework.ai:spring-ai-vector-store-advisor")
 
     // EIPs
     implementation("org.apache.camel.springboot:camel-spring-boot-starter:4.20.0")
     implementation("org.apache.camel.springboot:camel-file-starter:4.20.0")
+
+    // Docker compose
+    runtimeOnly("org.springframework.boot:spring-boot-docker-compose")
+
+    // Source: https://mvnrepository.com/artifact/com.microsoft.onnxruntime/onnxruntime_gpu
+//    implementation("com.microsoft.onnxruntime:onnxruntime_gpu:1.26.0")
 }
 
 dependencyManagement {

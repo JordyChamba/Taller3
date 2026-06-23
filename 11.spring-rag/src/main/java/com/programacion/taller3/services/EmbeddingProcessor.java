@@ -12,16 +12,17 @@ import java.util.List;
 public class EmbeddingProcessor {
     @Autowired
     VectorStore vectorStore;
-
     @Autowired
     EmbeddingModel embeddingModel;
 
-    public void procesar(List<Document> documents) {
-        System.out.println("EmbeddingProcessor::procesar documentos: " + documents.size() );
+
+    public void procesar(List<Document> documents){
+        System.out.println("EmbeddingProcesor: procesar docuemtnos " +  documents.size());
 
         System.out.println(embeddingModel);
         System.out.println(vectorStore);
 
         vectorStore.add(documents);
+
     }
 }
