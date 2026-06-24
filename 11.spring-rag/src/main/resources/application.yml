@@ -6,6 +6,8 @@ app:
   key: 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
   aimodel: llama-3.1-8b-instant
   url: https://api.groq.com/openai/v1
+  files:
+    inbound: C:/Users/fing.labcom/Music/Taller3/11.spring-rag/pdf/
 
 spring:
   docker:

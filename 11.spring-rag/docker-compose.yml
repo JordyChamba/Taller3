@@ -6,4 +6,4 @@ services:
       - "6333:6333"
       - "6334:6334"
     volumes:
-      - /home/kaandradec/Documents/workspace/uce/taller3/qdrant_storage/:/qdrant/storage:Z
+      - C:/Users/fing.labcom/Music/Taller3/11.spring-rag/qdrant_storage/:/qdrant/storage

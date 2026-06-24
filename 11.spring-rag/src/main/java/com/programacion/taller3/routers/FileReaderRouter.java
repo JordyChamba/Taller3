@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class FileReaderRouter extends RouteBuilder {
 
-    @Value("${app.files.inbound:/home/kaandradec/Documents/workspace/uce/taller3/springai/}")
+    @Value("${app.files.inbound}")
     String inboundPath;
 
     @Override
