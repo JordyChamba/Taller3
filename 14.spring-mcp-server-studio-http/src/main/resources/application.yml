@@ -1,0 +1,10 @@
+server:
+  port: 3001
+spring:
+  ai:
+    mcp:
+      server:
+        name: mmi-mcp-server
+        version: 1.0.0
+        token: mi-token-secreto
+

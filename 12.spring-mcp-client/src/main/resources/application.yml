@@ -1,0 +1,40 @@
+server:
+  port: 8090
+
+app:
+  key: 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
+  aimodel: llama-3.1-8b-instant
+  url: https://api.groq.com/openai/v1
+  files:
+    inbound: C:/Users/fing.labcom/Music/Taller3/11.spring-rag/pdf/
+
+spring:
+  docker:
+    compose:
+      enabled: true
+      file: 11.spring-rag/docker-compose.yml
+
+  ai:
+    model:
+      embedding: transformers
+    embedding:
+      transformer:
+        onnx:
+          model-uri: classpath:models/model.onnx
+        tokenizer:
+          uri: classpath:models/tokenizer.json
+    vectorstore:
+      qdrant:
+        collection-name: springai
+    openai:
+      api-key: ${app.key}
+      base-url: ${app.url}
+      chat:
+        model: ${app.aimodel}
+    mcp:
+      enabled: true
+      servers-config: classpath:mcp-servers.json
+
+#logging:
+#  level:
+#    org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG

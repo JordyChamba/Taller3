@@ -100,7 +100,10 @@ public class ChatController {
                 .build();
 
         Flux<ServerSentEvent<String>> tokens = chatClient.prompt()
-                .user(message)
+                .user(userSpec ->
+                        userSpec.text(userPrompt)
+                                .param("question", request.message())
+                )
                 .advisors(qaAdvisor)
                 .stream()
                 .content()

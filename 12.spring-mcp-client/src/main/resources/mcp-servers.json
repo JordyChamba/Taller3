@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-Y", "@modelcontextprotocol/server-filesystem", "C:/distribuida2626"]
+    },
+    "mi-mcp-http": {
+      "url": "http://localhost:3001",
+      "token": "mi-token-secreto"
+    }
+  }
+}

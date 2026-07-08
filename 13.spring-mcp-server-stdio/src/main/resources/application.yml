@@ -1,0 +1,12 @@
+spring:
+  main:
+    banner-moder: off
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        name: mmi-mcp-server
+        version: 1.0.0
+logging:
+  level:
+    root: ERROR
